@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://leadrails.dev">leadrails.dev</a>
+  <a href="https://leadrails.dev/?ref=github">leadrails.dev</a>
 </p>
 
 ---
