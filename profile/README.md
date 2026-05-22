@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/leadrails/.github/main/profile/lockup-horizontal.svg" width="320" alt="LeadRails" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leadrails/.github/main/profile/lockup-horizontal-dark.svg">
+    <img src="https://raw.githubusercontent.com/leadrails/.github/main/profile/lockup-horizontal.svg" width="320" alt="LeadRails" />
+  </picture>
 </p>
 
 <p align="center">
